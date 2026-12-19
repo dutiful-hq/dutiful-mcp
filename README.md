@@ -1,4 +1,6 @@
 # Dutiful - Company background reports for agents
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dutiful-hq-dutiful-mcp-6aa2a5a0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dutiful-hq-dutiful-mcp-6aa2a5a0)
+
 
 Research you can cite. Before paying a registered supplier, check that the legal entity matches the business you mean. A Dutiful Company Report brings official registry facts, a company-level, name-only screen of the OFAC SDN and UK Sanctions List, and a news and web scan into one cited report. It is background research, not a verdict that a company is safe to trade with.
 
